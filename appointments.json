@@ -1,0 +1,12 @@
+[
+    {"id":1,"patient_id":1,"doctor_id":1,"date":"2025-10-05","time":"10:00","status":"Pending"},
+    {"id":2,"patient_id":2,"doctor_id":2,"date":"2025-10-06","time":"11:00","status":"Pending"},
+    {"id":3,"patient_id":3,"doctor_id":1,"date":"2025-10-07","time":"12:00","status":"Pending"},
+    {"id":4,"patient_id":4,"doctor_id":3,"date":"2025-10-08","time":"13:00","status":"Pending"},
+    {"id":5,"patient_id":5,"doctor_id":2,"date":"2025-10-09","time":"14:00","status":"Pending"},
+    {"id":6,"patient_id":6,"doctor_id":3,"date":"2025-10-10","time":"10:30","status":"Pending"},
+    {"id":7,"patient_id":7,"doctor_id":1,"date":"2025-10-11","time":"11:30","status":"Pending"},
+    {"id":8,"patient_id":8,"doctor_id":2,"date":"2025-10-12","time":"12:30","status":"Pending"},
+    {"id":9,"patient_id":9,"doctor_id":3,"date":"2025-10-13","time":"13:30","status":"Pending"},
+    {"id":10,"patient_id":10,"doctor_id":1,"date":"2025-10-14","time":"14:30","status":"Pending"}
+]

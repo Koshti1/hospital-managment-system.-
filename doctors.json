@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Anil Kumar",
+        "specialty": "General Physician"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Sneha Reddy",
+        "specialty": "Pediatrics"
+    },
+    {
+        "id": 3,
+        "name": "Dr. Rajesh Sharma",
+        "specialty": "Orthopedics"
+    },
+    {
+        "id": 4,
+        "name": "Dr. Priya Singh",
+        "specialty": "Dermatology"
+    },
+    {
+        "id": 5,
+        "name": "Dr. Amit Mehta",
+        "specialty": "Cardiology"
+    },
+    {
+        "id": 6,
+        "name": "kk ",
+        "specialty": "corona"
+    }
+]
